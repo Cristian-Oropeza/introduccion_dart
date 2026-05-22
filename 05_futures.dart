@@ -1,8 +1,8 @@
-void main(){
-
+void main() {
   print('Inicio del programa');
+
   httpGet('url').then((value) {
-    
+    print('Valor: $value');
   }).catchError((err) {
     print('Error: $err');
   });
@@ -10,9 +10,8 @@ void main(){
   print('Fin del programa');
 }
 
-String httpGet(String url){
-  return Future.delayed(Duration(seconds: 2), () {
+Future<String> httpGet(String url) {
+  return Future.delayed(const Duration(seconds: 2), () {
     throw ("Error en la petición");
   });
-
 }

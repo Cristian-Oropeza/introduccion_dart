@@ -1,5 +1,4 @@
-void main(){
-
+void main() {
   final String name = "";
   final int age = 5;
   final bool now = true;
@@ -8,16 +7,13 @@ void main(){
 
   dynamic errorMessage = "Hello";
 
-  
   print("""
-  $movie,
-  $rate,
+  $name,
+  $age,
   $now,
   $genres,
   $paths,
   $errorMessage
   ::Información
   """);
-
-
 }
